@@ -59,7 +59,7 @@ fun SplashApp() {
 @Composable
 fun SplashScreen(onTimeOut: () -> Unit) {
     LaunchedEffect(Unit) {
-        delay(2000)   // 2 seconds splash
+        delay(2000) 
         onTimeOut()
     }
 
@@ -74,11 +74,9 @@ fun SplashScreen(onTimeOut: () -> Unit) {
         )
     }
 }
-
 @Composable
 fun HomeScreen() {
     val scrollState = rememberScrollState()
-
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -90,10 +88,7 @@ fun HomeScreen() {
             fontSize = 24.sp,
             fontWeight = FontWeight.Bold
         )
-
         Spacer(modifier = Modifier.height(12.dp))
-
-        // Sample scroll content (replace with your SideEffects API weather logic)
         repeat(25) {
             Text(
                 text = "Weather Info Item #$it",
